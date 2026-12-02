@@ -1,0 +1,4 @@
+commit=b5bf85e8ea1076ad593ebc47f16ef761ef9633ba
+build=failure
+contrato=success
+run=https://github.com/ronxss/controle-financeiro-online/actions/runs/46888120636
